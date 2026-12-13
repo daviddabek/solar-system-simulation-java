@@ -20,6 +20,15 @@ public final class Constants {
      */
     public static final double TIME_STEP = SECONDS_PER_DAY / 4;
 
+    /** Initial window size in pixels. */
+    public static final double WINDOW_WIDTH = 1400;
+    public static final double WINDOW_HEIGHT = 900;
+
+    /** Zoom levels in pixels per metre (default is 130 pixels per AU). */
+    public static final double DEFAULT_SCALE = 130 / AU;
+    public static final double MIN_SCALE = 10 / AU;
+    public static final double MAX_SCALE = 1000 / AU;
+
     private Constants() {
         // Holds constants only, so it is never instantiated
     }
